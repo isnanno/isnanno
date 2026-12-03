@@ -47,7 +47,6 @@ Desenvolvo projetos pessoais para organizar bibliotecas de mídia, automatizar t
 | **Nikki** | Aplicativo de chat com servidores, mensagens diretas, voz e vídeo. |
 | **IsNanno Tools** | Extensão para Chrome com ferramentas para serviços como Google Fotos, Drive e Steam. |
 | **NannoMail** | Serviço de e-mail temporário com API e painel de administração. |
-| **YoRHa Image** | Interface web de geração de imagens com tema inspirado em NieR: Automata. |
 
 ## Tecnologias
 
