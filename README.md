@@ -16,7 +16,6 @@ Desenvolvo projetos pessoais para organizar bibliotecas de mídia, automatizar t
 | --- | --- |
 | [Moonlight Qt com microfone](https://github.com/isnanno/moonlight-qt-mlmc-mic) | Fork do cliente Moonlight para Windows com um canal de microfone separado do streaming. |
 | [PiP Click-Through](https://github.com/isnanno/PiPClickThrough) | Deixa a janela Picture-in-Picture do Chrome transparente ao mouse (click-through), com atalhos na bandeja do Windows. |
-| [Figurinhas](https://github.com/isnanno/figurinhas) | Acervo de figurinhas em formato WebP. |
 
 ## Projetos de desenvolvimento privado
 
